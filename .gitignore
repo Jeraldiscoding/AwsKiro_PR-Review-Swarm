@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment secrets — never commit real keys
+.env
+.env.local
+
+# Editor/OS junk
+.DS_Store
+*.log
+
+# NOTE: .kiro/ is intentionally NOT ignored here.
+# Judges review the .kiro/ folder directly — do not add it to this file.

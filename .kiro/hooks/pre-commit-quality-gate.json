@@ -1,0 +1,8 @@
+{
+  "name": "pre-commit-quality-gate",
+  "description": "Runs typecheck and lint before every commit; blocks the commit on failure.",
+  "eventType": "pre-commit",
+  "filePattern": "src/**/*.ts",
+  "instructions": "Before allowing this commit: 1) Run `npx tsc --noEmit` and fail if there are type errors. 2) Run `npx eslint src --max-warnings=0` and fail if there are lint errors. 3) If either fails, list the specific errors and block the commit rather than auto-fixing silently — the developer should see and approve any fix.",
+  "manualTrigger": false
+}
